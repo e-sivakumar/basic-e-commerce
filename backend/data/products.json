@@ -1,0 +1,51 @@
+[
+    {
+      "id": 1,
+      "name": "Casual Shirt",
+      "description": "Comfortable cotton casual shirt for everyday wear.",
+      "price": 499,
+      "image": "/images/shirt.jpg",
+      "category": "Clothing"
+    },
+    {
+      "id": 2,
+      "name": "Running Shoes",
+      "description": "Lightweight and durable running shoes for daily training.",
+      "price": 1299,
+      "image": "/images/shoes.jpg",
+      "category": "Footwear"
+    },
+    {
+      "id": 3,
+      "name": "Laptop Backpack",
+      "description": "Spacious backpack with padded laptop compartment.",
+      "price": 899,
+      "image": "/images/backpack.jpg",
+      "category": "Accessories"
+    },
+    {
+      "id": 4,
+      "name": "Wireless Headphones",
+      "description": "Over-ear Bluetooth headphones with noise cancellation.",
+      "price": 1599,
+      "image": "/images/headphones.jpg",
+      "category": "Electronics"
+    },
+    {
+      "id": 5,
+      "name": "Smart Watch",
+      "description": "Fitness tracking smartwatch with heart rate monitor.",
+      "price": 2499,
+      "image": "/images/smartwatch.jpg",
+      "category": "Electronics"
+    },
+    {
+      "id": 6,
+      "name": "Coffee Mug",
+      "description": "Ceramic coffee mug with a sleek matte finish.",
+      "price": 199,
+      "image": "/images/mug.jpg",
+      "category": "Home & Kitchen"
+    }
+  ]
+  

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1758871966755,
+    "user": {
+      "firstName": "ads",
+      "lastName": "sdasd",
+      "address": "sdasdaskdnsad\nadsakndasdnads\nadandsaksjdnasda\nsdasdjansdjasd\nasdsadssdasdad\nsadasdasd\nsdasdadssadasdasdsa"
+    },
+    "items": [
+      {
+        "id": 1,
+        "name": "Casual Shirt",
+        "description": "Comfortable cotton casual shirt for everyday wear.",
+        "price": 499,
+        "image": "/images/shirt.jpg",
+        "category": "Clothing",
+        "qty": 1
+      }
+    ],
+    "total": 499,
+    "createdAt": "2025-09-26T07:32:46.755Z"
+  }
+]
